@@ -25,7 +25,7 @@ sudo pip install --upgrade rq requests apscheduler==2.1.2 tornado-redis xlrd rom
 * Clone the github repository.
 ```bash
 sudo git clone https://github.com/toppatch/vFense -b current /opt/TopPatch
-sudo ln -s /opt/TopPatch/tp/src /usr/local/lib/python2.7/dist-packages/vFense
+pip install --extra-index-url=https://packagecloud.io/ttysteale/vFense/pypi/simple vFense
 ```
 
 * Go to Initialize vFense
